@@ -12,13 +12,6 @@ The benchmark is designed to measure how query time changes with graph size, tra
 
 The repository uses deterministic Barabasi-Albert graph generation. No real personal data are used.
 
-## Team
-
-- Harleen Kaur
-- Gurveer Singh Brar
-- Hardik Jassal
-- Harmanparteek Singh
-- Faculty mentor: Dr. Vijay Kumar
 
 The paper includes a draft contribution statement. The group must check and correct it to reflect the work each person actually completed.
 
